@@ -1,32 +1,39 @@
-# Sergio de Juan Galán
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Sergio de Juan Galán. Analista de Ciberseguridad · AppSec · Blue Team · Seguridad en IA">
+</picture>
 
-**Analista de Ciberseguridad** · AppSec, Blue Team y seguridad en IA · Sevilla
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-teurisdev.github.io-172033?style=for-the-badge)](https://teurisdev.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sergio_de_Juan_Galán-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sergio-de-juan-galan/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_1%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Teuris)
-[![Email](https://img.shields.io/badge/Email-Escríbeme-C2410C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergidejuangalan@gmail.com)
+<p>
+  <a href="https://teurisdev.github.io"><img src="https://img.shields.io/badge/Portfolio-teurisdev.github.io-172033?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sergio-de-juan-galan/"><img src="https://img.shields.io/badge/LinkedIn-Sergio_de_Juan_Galán-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://tryhackme.com/p/Teuris"><img src="https://img.shields.io/badge/TryHackMe-Top_1%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Top 1%"></a>
+  <a href="mailto:sergidejuangalan@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ## Ahora mismo
 
-- Analista de Ciberseguridad en **TEMOTIVA** (healthtech): implantación de Wazuh, revisión de seguridad de la API y controles DevSecOps en GitHub.
-- Cursando el **Máster en Ciberseguridad** (Campus Internacional de Ciberseguridad – ENIIT y UCAM, con Telefónica Tech).
-- Antes: team lead de desarrollo, prácticas de AppSec (SAST, DAST, hardening) y cinco años como técnico de sonido en los informativos en directo de RTVE.
+- Analista de Ciberseguridad en **TEMOTIVA** (healthtech): implantación de Wazuh, seguridad de la API y controles DevSecOps en GitHub.
+- Cursando el **Máster en Ciberseguridad** (ENIIT y UCAM, con Telefónica Tech).
+- Antes: team lead de desarrollo, prácticas de AppSec y cinco años de directo en los informativos de RTVE.
 
 ## Proyectos
 
-### [Privacy Filter](https://github.com/TeurisDev/privacy-filter)
-
-Quita los datos personales de un texto antes de enviarlo a una IA externa. Combina el modelo abierto `openai/privacy-filter` con reglas validadas para DNI/NIE, IBAN y tarjetas.
-
-- En 78 comprobaciones en español, el modelo solo dejaba escapar 9 datos; con las reglas añadidas, ninguno.
-- Un texto largo tumbaba el proceso por memoria (OWASP LLM10); analizando por trozos el pico bajó de más de 8 GB a 3,26 GB.
-
-[![Privacy Filter: texto original y texto anonimizado con tokens](https://raw.githubusercontent.com/TeurisDev/privacy-filter/main/docs/img/captura-1-anonimizado.png)](https://github.com/TeurisDev/privacy-filter)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/TeurisDev/privacy-filter"><img src="https://raw.githubusercontent.com/TeurisDev/privacy-filter/main/docs/img/captura-1-anonimizado.png" alt="Privacy Filter: texto original y texto anonimizado con tokens"></a>
+      <h3><a href="https://github.com/TeurisDev/privacy-filter">Privacy Filter</a></h3>
+      <p>Quita los datos personales de un texto antes de enviarlo a una IA y los devuelve a la respuesta. Modelo abierto más reglas validadas para DNI/NIE, IBAN y tarjetas: de 9 fugas a 0 en 78 comprobaciones.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>OWASP LLM Top 10</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Certificaciones
 
-- **SEC1: Cyber Security 101**, TryHackMe
+<a href="https://assets.tryhackme.com/certification-certificate/6a365e9069547c3fd4e57bcd.pdf"><img src="https://img.shields.io/badge/TryHackMe-SEC1_Certified-88CC14?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe SEC1: Cyber Security 101 (ver certificado)"></a>
+
+- **SEC1: Cyber Security 101**, TryHackMe ([ver certificado](https://assets.tryhackme.com/certification-certificate/6a365e9069547c3fd4e57bcd.pdf))
 - **Foundations of Cybersecurity**, Google
 - **Intro to Splunk** y **Using Fields**, Splunk
 - **AI Security Learning Path**, TryHackMe
