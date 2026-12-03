@@ -48,7 +48,7 @@
 ## Herramientas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,docker,nginx,githubactions,linux,git&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cdocker%2Cnginx%2Cgithubactions%2Clinux%2Cgit&theme=dark">
   <img src="https://skillicons.dev/icons?i=python,fastapi,docker,nginx,githubactions,linux,git&theme=light" alt="Python, FastAPI, Docker, Nginx, GitHub Actions, Linux, Git">
 </picture>
 
