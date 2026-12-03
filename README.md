@@ -2,7 +2,7 @@
 
 Ciberseguridad: AppSec, Blue Team y seguridad en IA, desde Sevilla.
 
-- Analista de Ciberseguridad en TEMOTIVA, una healthtech: implantación de Wazuh, revisión de endpoints y automatizaciones de seguridad en GitHub. Antes fui allí Software Development Team Lead y empecé con prácticas de AppSec (SAST, DAST, hardening).
+- Analista de Ciberseguridad en TEMOTIVA, una healthtech: implantación de Wazuh, revisión de seguridad de la API y automatizaciones de seguridad en GitHub. Antes fui allí Software Development Team Lead y empecé con prácticas de AppSec (SAST, DAST, hardening).
 - Máster en Ciberseguridad (ENIIT y UCAM, con Telefónica Tech), en curso. Certificación SEC1 de TryHackMe y Top 1% de la plataforma.
 - Cinco años como técnico de sonido en los informativos en directo de RTVE.
 
