@@ -61,10 +61,33 @@ def svg(theme, title, line):
 '''
 
 
+def pie(theme, texto):
+    """Franja fina para cerrar el README, con el mismo estilo que el banner."""
+    c = THEMES[theme]
+    h = 96
+    t = escape(texto)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-label="{t}">
+  <title>{t}</title>
+  <style>
+    .t {{ font: 700 30px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: {c['ink']}; }}
+    .p {{ font: 700 30px "Cascadia Mono", Consolas, "SFMono-Regular", "Liberation Mono", monospace; fill: {c['accent']}; }}
+  </style>
+  <rect width="{W}" height="{h}" rx="14" fill="{c['bg']}"/>
+  <text class="p" x="{X0}" y="58">&gt;</text>
+  <text class="t" x="{X0 + 34}" y="58">{t}</text>
+  <rect x="{W - X0 - 72}" y="46" width="72" height="4" fill="{c['accent']}"/>
+</svg>
+'''
+
+
 if __name__ == '__main__':
+    # python generar_banner.py <carpeta> "<Título>" "<línea>"   → banner-light/dark.svg
+    # python generar_banner.py <carpeta> --pie "<texto>"        → pie-light/dark.svg
     out, title, line = sys.argv[1:4]
     os.makedirs(out, exist_ok=True)
     for theme in THEMES:
-        with open(os.path.join(out, f'banner-{theme}.svg'), 'w', encoding='utf-8') as f:
-            f.write(svg(theme, title, line))
+        nombre, contenido = (f'pie-{theme}.svg', pie(theme, line)) if title == '--pie' \
+            else (f'banner-{theme}.svg', svg(theme, title, line))
+        with open(os.path.join(out, nombre), 'w', encoding='utf-8') as f:
+            f.write(contenido)
     print('ok', len(line), 'caracteres')

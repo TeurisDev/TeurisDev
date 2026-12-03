@@ -10,11 +10,27 @@
   <a href="mailto:sergidejuangalan@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## Ahora mismo
-
-- Analista de Ciberseguridad en **TEMOTIVA** (healthtech): implantación de Wazuh, seguridad de la API y controles DevSecOps en GitHub.
-- Cursando el **Máster en Ciberseguridad** (ENIIT y UCAM, con Telefónica Tech).
-- Antes: team lead de desarrollo, prácticas de AppSec y cinco años de directo en los informativos de RTVE.
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>Ahora mismo</h3>
+      <ul>
+        <li>Analista de Ciberseguridad en <b>TEMOTIVA</b> (healthtech): Wazuh, seguridad de la API y DevSecOps en GitHub.</li>
+        <li>Cursando el <b>Máster en Ciberseguridad</b> (ENIIT y UCAM, con Telefónica Tech).</li>
+        <li>Antes: team lead de desarrollo, prácticas de AppSec y cinco años de directo en RTVE.</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+      <h3>Certificaciones</h3>
+      <a href="https://assets.tryhackme.com/certification-certificate/6a365e9069547c3fd4e57bcd.pdf"><img src="https://img.shields.io/badge/TryHackMe-SEC1_Certified-88CC14?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe SEC1: Cyber Security 101 (ver certificado)"></a>
+      <ul>
+        <li><b>Foundations of Cybersecurity</b>, Google</li>
+        <li><b>Intro to Splunk</b> y <b>Using Fields</b>, Splunk</li>
+        <li><b>AI Security Learning Path</b>, TryHackMe</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## Proyectos
 
@@ -29,24 +45,27 @@
   </tr>
 </table>
 
-## Certificaciones
-
-<a href="https://assets.tryhackme.com/certification-certificate/6a365e9069547c3fd4e57bcd.pdf"><img src="https://img.shields.io/badge/TryHackMe-SEC1_Certified-88CC14?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe SEC1: Cyber Security 101 (ver certificado)"></a>
-
-- **SEC1: Cyber Security 101**, TryHackMe ([ver certificado](https://assets.tryhackme.com/certification-certificate/6a365e9069547c3fd4e57bcd.pdf))
-- **Foundations of Cybersecurity**, Google
-- **Intro to Splunk** y **Using Fields**, Splunk
-- **AI Security Learning Path**, TryHackMe
-
 ## Herramientas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,docker,nginx,githubactions,linux,git&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,nginx,githubactions,linux,git&theme=light" alt="Python, FastAPI, Docker, Nginx, GitHub Actions, Linux, Git">
+</picture>
+
 ![Wazuh](https://img.shields.io/badge/Wazuh-3D82F1?style=flat-square)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pie-dark.svg">
+  <img src="assets/pie-light.svg" width="100%" alt="¿Hablamos? Abierto a nuevos retos en ciberseguridad">
+</picture>
+
+<p align="center">
+  <a href="mailto:sergidejuangalan@gmail.com">sergidejuangalan@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/sergio-de-juan-galan/">LinkedIn</a> ·
+  <a href="https://teurisdev.github.io">teurisdev.github.io</a>
+</p>

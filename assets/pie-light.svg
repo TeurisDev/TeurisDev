@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="¿Hablamos? Abierto a nuevos retos en ciberseguridad">
+  <title>¿Hablamos? Abierto a nuevos retos en ciberseguridad</title>
+  <style>
+    .t { font: 700 30px "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #172033; }
+    .p { font: 700 30px "Cascadia Mono", Consolas, "SFMono-Regular", "Liberation Mono", monospace; fill: #a86400; }
+  </style>
+  <rect width="1200" height="96" rx="14" fill="#eef1f4"/>
+  <text class="p" x="64" y="58">&gt;</text>
+  <text class="t" x="98" y="58">¿Hablamos? Abierto a nuevos retos en ciberseguridad</text>
+  <rect x="1064" y="46" width="72" height="4" fill="#a86400"/>
+</svg>
