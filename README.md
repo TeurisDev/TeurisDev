@@ -37,6 +37,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/TeurisDev/honeypot"><img src="https://raw.githubusercontent.com/TeurisDev/honeypot/main/docs/img/panel-en-vivo.png" alt="Honeypot: panel en directo con los comandos de los atacantes y su técnica MITRE ATT&CK"></a>
+      <h3><a href="https://github.com/TeurisDev/honeypot">Honeypot SSH</a></h3>
+      <p>Cowrie en Docker, un simulador de bots que lo ataca y un panel que clasifica en directo cada comando según MITRE ATT&amp;CK, con informe por simulación y análisis de una sesión con sus IOC.</p>
+      <p><code>Python</code> <code>Docker</code> <code>Cowrie</code> <code>MITRE ATT&amp;CK</code></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/TeurisDev/privacy-filter"><img src="https://raw.githubusercontent.com/TeurisDev/privacy-filter/main/docs/img/captura-1-anonimizado.png" alt="Privacy Filter: texto original y texto anonimizado con tokens"></a>
       <h3><a href="https://github.com/TeurisDev/privacy-filter">Privacy Filter</a></h3>
       <p>Quita los datos personales de un texto antes de enviarlo a una IA y los devuelve a la respuesta. Modelo abierto más reglas validadas para DNI/NIE, IBAN y tarjetas: de 9 fugas a 0 en 78 comprobaciones.</p>
