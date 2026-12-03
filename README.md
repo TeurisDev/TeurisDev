@@ -1,6 +1,6 @@
 ## Sergio de Juan Galán
 
-Ciberseguridad: AppSec y Blue Team, desde Sevilla.
+Ciberseguridad: AppSec, Blue Team y seguridad en IA, desde Sevilla.
 
 - Software Development Team Lead en TEMOTIVA, una healthtech donde protejo datos médicos sensibles. Antes hice allí prácticas de AppSec (SAST, DAST, hardening).
 - Máster en Ciberseguridad (ENIIT y UCAM, con Telefónica Tech), en curso. Certificación SEC1 de TryHackMe y Top 1% de la plataforma.
