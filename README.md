@@ -13,7 +13,7 @@
 - Cursando el **Máster en Ciberseguridad** (Campus Internacional de Ciberseguridad – ENIIT y UCAM, con Telefónica Tech).
 - Antes: team lead de desarrollo, prácticas de AppSec (SAST, DAST, hardening) y cinco años como técnico de sonido en los informativos en directo de RTVE.
 
-## Proyecto destacado
+## Proyectos
 
 ### [Privacy Filter](https://github.com/TeurisDev/privacy-filter)
 
